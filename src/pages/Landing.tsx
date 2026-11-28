@@ -112,8 +112,10 @@ export default function Landing() {
             {steps.map((s, i) => (
               <Reveal key={s.t} delay={i * 0.1}>
                 <li className="glass relative h-full rounded-3xl p-6">
-                  <span className="absolute -top-4 right-5 font-display text-6xl font-black text-violet/15">{i + 1}</span>
-                  <s.icon className="mb-4 h-8 w-8 text-violet" aria-hidden />
+                  <div className="mb-4 flex h-14 items-center justify-between">
+                    <s.icon className="h-8 w-8 text-violet" aria-hidden />
+                    <span className="font-display text-5xl font-black leading-none text-violet/20">{i + 1}</span>
+                  </div>
                   <h3 className="text-lg font-bold text-night">{s.t}</h3>
                   <p className="mt-1 text-sm text-night/70">{s.d}</p>
                 </li>
