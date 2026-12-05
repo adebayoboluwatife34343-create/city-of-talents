@@ -1,14 +1,11 @@
 import { motion, useInView } from 'framer-motion'
 import { Link, type LinkProps } from 'react-router-dom'
 import { useRef, type ButtonHTMLAttributes, type ReactNode } from 'react'
-import { Star } from 'lucide-react'
 
 export function Logo({ light = false }: { light?: boolean }) {
   return (
     <span className="flex items-center gap-2.5">
-      <span className="grad-bg grid h-9 w-9 place-items-center rounded-xl shadow-lg shadow-fuchsia-500/30">
-        <Star className="h-5 w-5 fill-white text-white" aria-hidden />
-      </span>
+      <img src="/img/logo.png" alt="" className="h-11 w-auto drop-shadow-md" />
       <span className={`font-display text-[15px] font-bold leading-none tracking-tight ${light ? 'text-white' : 'text-night'}`}>
         THE CITY<br />
         <span className="grad-text text-[15px]">OF TALENTS</span>
